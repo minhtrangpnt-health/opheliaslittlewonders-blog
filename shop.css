@@ -218,3 +218,14 @@ main.wide{max-width:1240px}
 .top-gift p{margin:0!important;font-size:13.5px!important;font-weight:800;color:#2E5E4E;line-height:1.35}
 .top-gift .bonus{margin-right:4px}
 .sc-save{display:inline-block!important;background:#E3F4EA;color:#1F6B47!important;border-radius:999px;padding:1px 9px;margin-top:3px}
+/* owner 01/12 19:41: wall art What's inside cards, short files block, light popular searches */
+.wins{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:6px 0 14px}
+.wi{border-radius:14px;padding:10px 13px}
+.wi b{display:block;font-family:"Fredoka","Nunito",sans-serif;font-weight:600;font-size:16px;color:#2E5E4E;margin-bottom:3px}
+.wi span{font-size:13.5px;color:#4a5a54;line-height:1.45}
+.wi.c0{background:#FDEDE8}.wi.c1{background:#E8F3EE}.wi.c2{background:#FFF3D6}.wi.c3{background:#EAF0FA}
+.wi.gift{background:#FFF7E3;border:1.5px dashed #EE7B6A}.wi.gift b{color:#D8342C}
+.wfiles p{margin:4px 0}.wfiles b{color:#2E5E4E;margin-right:6px}
+.wsz i{font-style:normal;display:inline-block;background:#E8F3EE;color:#2E5E4E;font-weight:800;font-size:12.5px;border-radius:999px;padding:1px 9px;margin:2px 4px 2px 0}
+.psearch{font-size:12.5px;color:#7a877f;margin:18px 0 6px;line-height:1.8}
+.psearch b{color:#5d6b64}.psearch span{color:#3d8a6b;margin-right:8px;white-space:nowrap}
