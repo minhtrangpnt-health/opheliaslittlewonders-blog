@@ -211,3 +211,4 @@ main.wide{max-width:1240px}
 .in-gift img{width:52%;border-radius:10px;display:block;box-shadow:0 2px 10px rgba(70,48,42,.12)}
 .in-gift p{margin:0;font-size:15px;line-height:1.45}
 @media (max-width:760px){.in-gift{flex-direction:column}.in-gift img{width:100%}}
+.gal-cr{margin:0;font-size:11px;color:#7a6a62;text-align:center}

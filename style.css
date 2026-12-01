@@ -773,3 +773,4 @@ html body main #paper .btn-all{border-color:#4b7a3f!important}
 html body .menu a[href="#paper"]{background:#e9f4e1!important;color:#4b7a3f!important;border-color:#4b7a3f55!important}
 html body main #yours{background-color:#e5f0fa!important}
 html body main #yours .shelf-h h2,html body main #yours .shelf-h h2 a,html body main #yours .btn-all{color:#2e6ba3!important}
+html body main #books .tile img{background:linear-gradient(100deg,#fdeceb 0%,#fef0e0 20%,#FEF2D8 40%,#e9f4e1 60%,#e5f0fa 80%,#ebe9f8 100%)!important}
