@@ -8,7 +8,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito:wght@400;700&family=Sorts+Mill+Goudy&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <style>
-.gp{max-width:900px;margin:0 auto}
+main{max-width:1180px!important}
+.gp{max-width:1180px;margin:0 auto}
 .crumbs{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 14px}
 .crumbs a{background:#fff;border:2px solid #2E5E4E;color:#2E5E4E;font-weight:800;border-radius:999px;padding:5px 14px;text-decoration:none;font-size:15px}
 .gtop{background:linear-gradient(135deg,#FFF1D6,#FDE3DC 60%,#E4F1EC);border-radius:26px;padding:22px 24px;text-align:center}
@@ -24,6 +25,24 @@
 .center{text-align:center}
 .small{font-size:14px;color:#7a6a62}
 @media (max-width:640px){.why{grid-template-columns:1fr}.pics img{width:44%;min-width:0}}
+.pics.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pics.grid img{width:100%;min-width:0;max-width:none}
+.gdl{display:flex;gap:18px;align-items:center;justify-content:center;flex-wrap:wrap;margin:10px 0 6px}
+.why{max-width:900px;margin:8px auto 18px}
+.xs-h{font-family:"Fredoka","Nunito",sans-serif;color:#2E5E4E;font-size:24px;margin:34px 0 4px}
+.xs-sub{margin:0 0 12px;color:#5d6b64}
+.rel{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.rel a{display:block;background:#fff;border-radius:14px;overflow:hidden;text-decoration:none;color:#2E5E4E;font-weight:800;box-shadow:0 3px 10px rgba(70,48,42,.1)}
+.rel img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.rel span{display:block;padding:8px 10px;font-size:14.5px;line-height:1.35}
+.xbooks{background:linear-gradient(135deg,#FFF1D6,#FDE3DC 60%,#E4F1EC);border-radius:24px;padding:20px 22px;margin-top:34px}
+.xbooks .xs-h{margin-top:0}
+.xb{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.xb a{text-decoration:none;color:#2E5E4E;font-weight:800;font-size:14px;text-align:center}
+.xb img{width:100%;border-radius:10px;box-shadow:0 3px 10px rgba(70,48,42,.15);display:block;margin-bottom:6px;background:#fff}
+.xcta{text-align:center;margin:16px 0 2px}
+.xcta a{display:inline-block;background:#2E5E4E;color:#fff!important;font-weight:800;padding:10px 22px;border-radius:999px;text-decoration:none}
+@media (max-width:760px){.pics.grid,.rel{grid-template-columns:repeat(2,1fr)}.xb{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
@@ -33,10 +52,11 @@
 <main><div class="gp">
 <nav class="crumbs"><a class="back-src" href="free-gifts.html">← Back</a><a href="/">⌂ Home</a></nav>
 <section class="gtop"><p class="kind">Free gift · Colouring · A4</p><h1>Christmas Animal Questions</h1><p>Twelve big animals to colour, with one curious question on each page. Wonder first, then find the answers together at the end.</p></section>
-<div class="pics"><img src="anh/qua-xem/quality-colour-winter-p1.jpg" alt="Christmas Animal Questions - page 1" loading="lazy"><img src="anh/qua-xem/quality-colour-winter-p7.jpg" alt="Christmas Animal Questions - page 7" loading="lazy"><img src="anh/qua-xem/quality-colour-winter-p14.jpg" alt="Christmas Animal Questions - page 14" loading="lazy"></div>
+<div class="pics grid"><img src="anh/qua-xem/quality-colour-winter-p1.jpg" alt="Christmas Animal Questions - page 1" loading="lazy"><img src="anh/qua-xem/xmas-colour-p2.jpg" alt="Christmas Animal Questions - page 2" loading="lazy"><img src="anh/qua-xem/xmas-colour-p3.jpg" alt="Christmas Animal Questions - page 3" loading="lazy"><img src="anh/qua-xem/xmas-colour-p4.jpg" alt="Christmas Animal Questions - page 4" loading="lazy"><img src="anh/qua-xem/xmas-colour-p5.jpg" alt="Christmas Animal Questions - page 5" loading="lazy"><img src="anh/qua-xem/xmas-colour-p6.jpg" alt="Christmas Animal Questions - page 6" loading="lazy"><img src="anh/qua-xem/xmas-colour-p9.jpg" alt="Christmas Animal Questions - page 9" loading="lazy"><img src="anh/qua-xem/xmas-colour-p10.jpg" alt="Christmas Animal Questions - page 10" loading="lazy"></div>
 <ul class="why"><li>12 animal colouring pages</li><li>Big shapes and clear outlines</li><li>Answers and sources at the end</li></ul>
 <p class="center"><a class="dl" href="qua/christmas-animal-questions_colouring_A4.pdf" download>Free download · A4 PDF · 14 pages</a></p>
 <p class="center small">Print single-sided on A4 at 100%. Twelve colouring pages plus two pages for grown-ups. Free for personal use and your own class.</p>
+<h2 class="xs-h">More Christmas wonder to read</h2><p class="xs-sub">Curious Christmas questions from our blog, answered simply with trusted sources.</p><div class="rel"><a href="can-reindeer-see-ultraviolet.html"><img src="anh/t-reindeer.jpg" alt="" loading="lazy"><span>Can reindeer see things we can’t?</span></a><a href="do-penguins-have-knees.html"><img src="anh/b5-penguin.jpg" alt="" loading="lazy"><span>Do penguins have knees?</span></a><a href="what-colour-is-a-polar-bears-skin.html"><img src="anh/b5-polar-bear.jpg" alt="" loading="lazy"><span>What colour is a polar bear’s skin?</span></a><a href="why-do-christmas-beetles-come-out-at-christmas.html"><img src="anh/pop-beetle.jpg" alt="" loading="lazy"><span>Why do Christmas beetles come out at Christmas?</span></a></div><section class="xbooks"><h2 class="xs-h">🎄 Loved these questions? Meet Just Imagine! Christmas</h2><p class="xs-sub">Five little ebooks, one curious Christmas question each: a playful “just imagine…” story first, then the real science. Made for reading together on a tablet, with bonus print files.</p><div class="xb"><a href="shop-ji-xmas1.html"><img src="anh/shop/ji-xmas1.jpg" alt="Juni’s Christmas book" loading="lazy">Juni’s Christmas book</a><a href="shop-ji-xmas2.html"><img src="anh/shop/ji-xmas2.jpg" alt="Milo’s Christmas book" loading="lazy">Milo’s Christmas book</a><a href="shop-ji-xmas3.html"><img src="anh/shop/ji-xmas3.jpg" alt="Poppy’s Christmas book" loading="lazy">Poppy’s Christmas book</a><a href="shop-ji-xmas4.html"><img src="anh/shop/ji-xmas4.jpg" alt="Ollie’s Christmas book" loading="lazy">Ollie’s Christmas book</a><a href="shop-ji-xmas5.html"><img src="anh/shop/ji-xmas5.jpg" alt="Kiki’s Christmas book" loading="lazy">Kiki’s Christmas book</a></div><p class="xcta"><a href="shop-combo-xmas5.html">See all 5 books together →</a></p></section>
 <nav class="crumbs" style="margin-top:22px"><a class="back-src" href="free-gifts.html">← Back</a><a href="/">⌂ Home</a></nav>
 </div></main>
 <footer>
