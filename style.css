@@ -755,3 +755,6 @@ article .pull{margin-left:0!important;margin-right:0!important}
 @media (max-width:700px){.clipwrap{grid-template-columns:minmax(0,1fr);gap:8px}.clipwrap .clip{max-width:340px;margin:0 auto!important}}
 .clipwrap .val{grid-template-columns:minmax(0,1fr)}
 .clipwrap .val li{white-space:normal;overflow:visible;text-overflow:clip}
+/* small Etsy alternative link under the main buy button */
+.etsy-alt{font-size:14px;margin-top:10px;color:var(--muted,#5f6f68)}
+.etsy-alt a{color:inherit;text-decoration:underline;text-underline-offset:3px}
