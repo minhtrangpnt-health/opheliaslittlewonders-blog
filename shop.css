@@ -251,12 +251,13 @@ ul.wins li.g b{color:#D8342C}
 .sb.sale{background:transparent!important;border:0!important;box-shadow:none!important;padding-left:0!important;padding-right:0!important;border-top:1px dashed #EE7B6A88!important;border-radius:0!important;padding-top:10px!important}
 .sb.sale h2{font-size:22px}
 /* owner 01/12 23:22: clip first, info beside it; inside list = one item per row; headings close to their own content */
-.clip-side{align-self:start!important}.clip-side ul.wins{columns:1!important;margin:2px 0 10px}.clip-side ul.wins li{padding:5px 0}
-.clip-side .ab-h{margin:14px 0 4px!important}.clip-side .ab-h:first-child{margin-top:0!important}.clip-side .wfiles p{margin:2px 0}
-main h2,.ps h2{margin-top:30px!important;margin-bottom:8px!important}main h3{margin-bottom:4px!important}.ps{margin-top:0!important}
 /* owner 01/12 23:22: short chips, no icons; sale shelf framed but unlike Bundles; AUD note */
 .s-cats{flex-wrap:wrap}.s-cats .cf{display:none!important}.s-cats .cs{display:inline!important}.s-cats a{font-size:14px!important;padding:4px 13px!important;border-width:1px!important}
 .sb.sale{background:#FFF6F3!important;border:1.5px dashed #EE7B6A!important;border-radius:22px!important;padding:16px 18px!important;box-shadow:none!important}
 .s-aud{margin:3px 0 0!important;font-size:13px;font-weight:400;color:#9a8f86}
 .s-top .s-aud{font-weight:400!important;color:#9a8f86!important;font-size:13px!important}
-.clipwrap{align-items:start!important}.clipwrap .clip{align-self:start!important;position:sticky;top:70px}
+
+
+/* owner 01/12 23:34 made-with-care note */
+p.mwc{font-size:14px;line-height:1.55;color:#4a5a54;margin:10px 0 2px}p.mwc b{color:#2E5E4E}p.mwc-c{font-size:12px;color:#9a8f86;margin:0}
+.ps.mwc-box{background:#F3F8F5;border-radius:14px;padding:10px 16px}
