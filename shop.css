@@ -199,3 +199,15 @@ main.wide{max-width:1240px}
 .gal-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px;text-shadow:0 1px 4px rgba(0,0,0,.6)}
 .eb-l1 .eb-now,.eb-st .eb-now{min-height:0!important;line-height:1.15!important;display:inline-block!important}.eb-st .eb-was{line-height:1.2!important;margin-top:1px}
 .eb-cn{font-size:12px!important;line-height:1.35!important}
+/* 01/12 18:34: clip section uses the full width; play button instead of controls over the poster */
+.clipwrap{grid-template-columns:minmax(0,340px) minmax(0,1fr)!important;justify-content:stretch!important;gap:40px!important}
+.clip-play{position:absolute;left:50%;top:42%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;border:0;background:rgba(46,94,78,.9);color:#fff;font-size:26px;padding-left:5px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+@media (max-width:700px){.clipwrap{grid-template-columns:minmax(0,1fr)!important;gap:12px!important}}
+/* receive: bigger bonus picture */
+.rc-b img{width:56%!important}
+@media (max-width:760px){.rc-b img{width:100%!important}}
+/* free gift under Inside the book */
+.in-gift{display:flex;align-items:center;gap:18px;margin:14px auto 0;max-width:760px;background:#FFF6E8;border-radius:14px;padding:12px 16px}
+.in-gift img{width:52%;border-radius:10px;display:block;box-shadow:0 2px 10px rgba(70,48,42,.12)}
+.in-gift p{margin:0;font-size:15px;line-height:1.45}
+@media (max-width:760px){.in-gift{flex-direction:column}.in-gift img{width:100%}}

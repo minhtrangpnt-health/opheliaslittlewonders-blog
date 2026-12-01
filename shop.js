@@ -37,3 +37,4 @@ document.querySelectorAll('.ck-in nav a').forEach(function(a){if(a.getAttribute(
 if(!document.querySelector('.to-top')){var u=document.createElement('a');u.href='#';u.className='to-top';u.textContent='↑ Top';u.setAttribute('aria-label','Back to the top');u.onclick=function(e){e.preventDefault();scrollTo({top:0,behavior:'smooth'})};document.body.appendChild(u);
  var t=function(){var h=document.documentElement.scrollHeight-innerHeight;u.classList.toggle('show',h>200&&scrollY>Math.max(250,h*0.35))};addEventListener('scroll',t,{passive:true});addEventListener('resize',t);t()}
 })();
+document.querySelectorAll('.clip video').forEach(function(v){v.removeAttribute('controls');var f=v.parentNode;f.style.position='relative';var b=document.createElement('button');b.type='button';b.className='clip-play';b.setAttribute('aria-label','Play video with sound');b.textContent='▶';f.appendChild(b);b.onclick=function(){v.controls=true;v.muted=false;v.play();b.remove()}});
