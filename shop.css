@@ -229,3 +229,8 @@ ul.wins li.g b{color:#D8342C}
 .eb-cn{font-size:11px!important;font-weight:400!important;color:#8b928e!important;line-height:1.35!important}
 .clip-side .ab-h{font-family:"Fredoka","Nunito",sans-serif;font-weight:600;color:#2E5E4E;font-size:20px;margin:0 0 6px}
 .clip-side p{font-size:14.5px;line-height:1.6}
+
+/* owner 01/12 22:14: the two Just Imagine shelves must look different (rainbow: Christmas red, picture books orange) */
+.sb.p.xr{background:linear-gradient(135deg,#FDE3E0 0%,#FCEFEA 100%)!important;border:2px solid #E46A5E}
+.sb.p.jo{background:linear-gradient(135deg,#FFE6CC 0%,#FFF3E2 100%)!important;border:2px solid #F29A4A}
+.sb.p.jo h2{color:#C4621A}.sb.p.xr h2{color:#B8322A}
