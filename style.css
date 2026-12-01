@@ -800,3 +800,15 @@ h1 .gv-back{margin-left:12px!important}
 article>.gv-back{margin:8px 10px 14px 0!important}
 nav.back .h-home{margin-left:0!important}
 body.gview nav.back{display:none}
+/* owner 02/12: More like this = 4 posts in one row, a little wider than the text column */
+.more-sec{max-width:940px!important}
+.more-sec .more-grid{grid-template-columns:repeat(4,1fr)!important}
+.more-sec .more-grid .tile:nth-child(n+4){display:block}
+.more-sec .more-grid .tile:nth-child(n+5){display:none}
+@media (max-width:640px){.more-sec .more-grid{grid-template-columns:1fr 1fr!important}.more-sec .more-grid .tile:nth-child(n+3){display:block}.more-sec .more-grid .tile:nth-child(n+5){display:none}}
+/* owner 02/12: For parents = 2 tabs (big feelings | everyday parenting) */
+.ptabs{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 12px}
+.ptabs button{font:700 17px/1.2 "Fredoka","Nunito",sans-serif;padding:11px 22px;border-radius:14px;border:2px solid #2E5E4E;background:#fff;color:#2E5E4E;cursor:pointer}
+.ptabs button.on{background:#2E5E4E;color:#fff}
+.tab-off{display:none!important}
+body.gview .ptabs{display:none}
