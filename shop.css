@@ -261,3 +261,12 @@ ul.wins li.g b{color:#D8342C}
 /* owner 01/12 23:34 made-with-care note */
 p.mwc{font-size:14px;line-height:1.55;color:#4a5a54;margin:10px 0 2px}p.mwc b{color:#2E5E4E}p.mwc-c{font-size:12px;color:#9a8f86;margin:0}
 .ps.mwc-box{background:#F3F8F5;border-radius:14px;padding:10px 16px}
+/* owner 01/12 23:53: inside list = rows (2 columns only when 5+ items), close under its heading */
+ul.wins{columns:1!important}ul.wins:has(li:nth-child(5)){columns:2 320px!important}
+.pp > h3{margin-top:22px!important;margin-bottom:2px!important;line-height:1.2!important}.pp > h3 + ul.wins,.pp > h3 + .wfiles{margin-top:0!important}.pp > h3 + ul.wins li:first-child{padding-top:3px}
+/* free gift: badge alone on the left, text block on the right */
+.top-gift p{display:flex!important;align-items:baseline;gap:8px}.top-gift p .bonus{flex:none}
+/* one size for main content text; notes stay small */
+ul.simple li,.rc-b,.rc-b p,.rc-b li,.ebook-box span,.ebook-box b,.rc-a li,p.rc-h,.rc-g,ol.steps li,ol.steps li b,.ben span,.ben b,.try-box li,ul.try li{font-size:16px!important}
+/* made with care: plain small note under How to use, no box */
+.ps.mwc-box{background:none!important;padding:0!important;margin-top:4px!important}
