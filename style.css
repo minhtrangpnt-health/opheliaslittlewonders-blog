@@ -812,3 +812,12 @@ body.gview nav.back{display:none}
 .ptabs button.on{background:#2E5E4E;color:#fff}
 .tab-off{display:none!important}
 body.gview .ptabs{display:none}
+/* owner 02/12 v2: real folder tabs joined to the content under them */
+.section-page>form.search{margin:10px 0 4px}
+.ptabs{display:flex;gap:6px;margin:18px 0 0;border-bottom:3px solid #2E5E4E;flex-wrap:nowrap}
+.ptabs button{font:700 17px/1.2 "Fredoka","Nunito",sans-serif;padding:12px 22px 10px;border:2px solid #cfdcd5;border-bottom:none;border-radius:14px 14px 0 0;background:#f3efe6;color:#6b7a73;cursor:pointer;margin:0}
+.ptabs button:hover{background:#e8f1ec;color:#2E5E4E}
+.ptabs button.on{background:#2E5E4E;border-color:#2E5E4E;color:#fff}
+.ptabs + nav.jump{margin-top:0!important;background:#EEF5F1!important;border:0!important;border-radius:0 0 14px 14px!important;padding:10px 14px!important}
+.ptabs + nav.jump p>b{display:none}
+@media (max-width:560px){.ptabs button{font-size:14px;padding:10px 12px 8px}}
