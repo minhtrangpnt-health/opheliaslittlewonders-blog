@@ -231,6 +231,12 @@ ul.wins li.g b{color:#D8342C}
 .clip-side p{font-size:14.5px;line-height:1.6}
 
 /* owner 01/12 22:14: the two Just Imagine shelves must look different (rainbow: Christmas red, picture books orange) */
-.sb.p.xr{background:linear-gradient(135deg,#FDE3E0 0%,#FCEFEA 100%)!important;border:2px solid #E46A5E}
-.sb.p.jo{background:linear-gradient(135deg,#FFE6CC 0%,#FFF3E2 100%)!important;border:2px solid #F29A4A}
-.sb.p.jo h2{color:#C4621A}.sb.p.xr h2{color:#B8322A}
+.sb.p.xr h2{color:#B8322A}.sb.p.jo h2{color:#C4621A}
+/* owner 01/12 22:15: shelves calmer: pale tint, thin light border; only the bundle shelf stays bold */
+.sb:not(.bun){border-width:1px!important;border-style:solid!important;box-shadow:none!important}
+.sb.p.xr{background:#FDF3F1!important;border-color:#F3CFC9!important}
+.sb.p.jo{background:#FFF6EC!important;border-color:#F6D9BC!important}
+.sb.y{background:#FFF9EC!important;border-color:#F3E2B8!important}
+.sb.g{background:#F3F9EF!important;border-color:#D3E6C8!important}
+.sb.b{background:#F1F7FC!important;border-color:#CFE0F0!important}
+.sb.o{background:#F5F4FC!important;border-color:#DAD6F1!important}
