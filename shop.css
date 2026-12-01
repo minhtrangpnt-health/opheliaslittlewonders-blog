@@ -280,3 +280,9 @@ p.rc-h,.ebook-box b,ol.steps li b,.ben b,ul.wins li b,.wfiles b,.ps.faq summary,
 ul.simple li,.ebook-box span,.rc-a li,.rc-b,.rc-b li,ol.steps li,.ben span,ul.wins li,.wfiles p,.clip-side p:not(.mwc):not(.mwc-c),.ps.faq p,.helpbox p,.rc-paper{font-size:16px!important;color:#46302A!important;line-height:1.55!important}
 .wfiles p.small,.spec dt,.spec dd{font-size:14px!important;color:#6b7a73!important}
 ul.wins{margin:0 0 6px!important}ul.wins li{padding:6px 0!important}.wfiles p{margin:3px 0!important}
+/* owner 02/12: How to buy back to green box, white text + yellow step titles; main section titles a little bigger, all equal */
+.pp .buyhow h2{color:#fff!important}
+.pp .buyhow ol.steps li{color:#fff!important}
+.pp .buyhow ol.steps li b{color:#FFE9A8!important}
+.pp .buyhow .eb-note{color:#d9ebe3!important}
+.pp h2,.pp > h3,.clip-side .ab-h{font-family:"Fredoka","Nunito",sans-serif!important;font-size:25px!important;font-weight:600!important;color:#2E5E4E!important;line-height:1.2!important}

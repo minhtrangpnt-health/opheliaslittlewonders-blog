@@ -794,3 +794,9 @@ main:has(> article){max-width:880px}article p{margin:0 0 .75em}article{line-heig
 .section-page .jump{margin:4px 0!important;padding-top:4px!important;padding-bottom:4px!important}.section-page .search{margin:6px 0 4px!important}
 .section-page h2{margin-top:16px!important;margin-bottom:2px!important}.section-page h3{margin-top:14px!important}
 article img.hc4{aspect-ratio:1.63;object-fit:cover}article img.hc8{aspect-ratio:16/9;object-fit:cover}
+/* owner 02/12: All groups + Home = same-size pills, side by side by the title and at the bottom */
+.h-home,.gv-back{display:inline-block;vertical-align:middle;font:700 15px/1.2 "Nunito",system-ui,sans-serif!important;color:#2E5E4E!important;background:#fff!important;border:2px solid #2E5E4E!important;border-radius:999px!important;padding:6px 15px!important;text-decoration:none!important;cursor:pointer;margin:0 0 0 10px!important}
+h1 .gv-back{margin-left:12px!important}
+article>.gv-back{margin:8px 10px 14px 0!important}
+nav.back .h-home{margin-left:0!important}
+body.gview nav.back{display:none}
