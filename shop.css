@@ -240,3 +240,9 @@ ul.wins li.g b{color:#D8342C}
 .sb.g{background:#F3F9EF!important;border-color:#D3E6C8!important}
 .sb.b{background:#F1F7FC!important;border-color:#CFE0F0!important}
 .sb.o{background:#F5F4FC!important;border-color:#DAD6F1!important}
+
+/* On sale now shelf + home sale banner (owner 01/12 22:52) */
+.sb.sale{background:#FFF1EE!important;border:2px solid #EE7B6A!important}
+.sb.sale h2{color:#C9503F}.sb.sale .sl{color:#7a4a3f;font-weight:700}
+.s-cats .c-sale{background:#EE7B6A!important;color:#fff!important;border-color:#EE7B6A!important}
+.sb[hidden],.s-cats a[hidden]{display:none!important}

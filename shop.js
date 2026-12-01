@@ -38,3 +38,13 @@ if(!document.querySelector('.to-top')){var u=document.createElement('a');u.href=
  var t=function(){var h=document.documentElement.scrollHeight-innerHeight;u.classList.toggle('show',h>200&&scrollY>Math.max(250,h*0.35))};addEventListener('scroll',t,{passive:true});addEventListener('resize',t);t()}
 })();
 document.querySelectorAll('.clip video').forEach(function(v){v.removeAttribute('controls');var f=v.parentNode;f.style.position='relative';var b=document.createElement('button');b.type='button';b.className='clip-play';b.setAttribute('aria-label','Play video with sound');b.textContent='▶';f.appendChild(b);b.onclick=function(){v.controls=true;v.muted=false;v.play();b.remove()}});
+
+/* owner 01/12 22:52: "On sale now" shelf shows only while an Etsy sale runs (Sydney date); cards not on sale today are removed */
+(function(){var b=document.getElementById('sale');if(!b)return;var P=window.OLW_PRICES||{sales:[]};
+ var d;try{d=new Intl.DateTimeFormat('en-CA',{timeZone:'Australia/Sydney'}).format(new Date())}catch(e){d=new Date().toISOString().slice(0,10)}
+ var on={},end='';P.sales.forEach(function(s){if(d>=s.from&&d<=s.to){s.ids.forEach(function(i){on[i]=1});if(!end||s.to<end)end=s.to}});
+ b.querySelectorAll('.sc').forEach(function(c){var p=c.querySelector('[data-etsy]');if(!p||!on[p.getAttribute('data-etsy')])c.remove()});
+ if(!b.querySelector('.sc')){b.remove();return}
+ b.hidden=false;var ch=document.querySelector('.c-sale');if(ch)ch.hidden=false;
+ var e=b.querySelector('.sale-end');if(e&&end){var t=new Date(end+'T12:00:00');e.textContent='Ends '+t.toLocaleDateString('en-AU',{day:'numeric',month:'long'})+'.'}
+ if(location.hash==='#sale')setTimeout(function(){b.scrollIntoView({behavior:'smooth'})},50)})();
