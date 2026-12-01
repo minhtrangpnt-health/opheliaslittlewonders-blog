@@ -263,10 +263,20 @@ p.mwc{font-size:14px;line-height:1.55;color:#4a5a54;margin:10px 0 2px}p.mwc b{co
 .ps.mwc-box{background:#F3F8F5;border-radius:14px;padding:10px 16px}
 /* owner 01/12 23:53: inside list = rows (2 columns only when 5+ items), close under its heading */
 ul.wins{columns:1!important}ul.wins:has(li:nth-child(5)){columns:2 320px!important}
-.pp > h3{margin-top:22px!important;margin-bottom:2px!important;line-height:1.2!important}.pp > h3 + ul.wins,.pp > h3 + .wfiles{margin-top:0!important}.pp > h3 + ul.wins li:first-child{padding-top:3px}
+
 /* free gift: badge alone on the left, text block on the right */
 .top-gift p{display:flex!important;align-items:baseline;gap:8px}.top-gift p .bonus{flex:none}
 /* one size for main content text; notes stay small */
 ul.simple li,.rc-b,.rc-b p,.rc-b li,.ebook-box span,.ebook-box b,.rc-a li,p.rc-h,.rc-g,ol.steps li,ol.steps li b,.ben span,.ben b,.try-box li,ul.try li{font-size:16px!important}
 /* made with care: plain small note under How to use, no box */
 .ps.mwc-box{background:none!important;padding:0!important;margin-top:4px!important}
+
+/* owner 01/12 23:58: ONE type scale on product pages (3 levels), moderate gaps
+   L1 section title = h2 22px green | L2 block title = 18px 700 green | L3 item label 16px 700 green, body 16px ink | notes 13-14px grey */
+.pp h2{margin:30px 0 10px!important}
+.pp > h3,.clip-side .ab-h,h3.try-h{font-family:"Fredoka","Nunito",sans-serif!important;font-size:18px!important;font-weight:600!important;color:#2E5E4E!important;line-height:1.25!important;margin:20px 0 8px!important}
+.clip-side .ab-h:first-child{margin-top:0!important}
+p.rc-h,.ebook-box b,ol.steps li b,.ben b,ul.wins li b,.wfiles b,.ps.faq summary,.helpbox b{font-size:16px!important;font-weight:700!important;color:#2E5E4E!important}
+ul.simple li,.ebook-box span,.rc-a li,.rc-b,.rc-b li,ol.steps li,.ben span,ul.wins li,.wfiles p,.clip-side p:not(.mwc):not(.mwc-c),.ps.faq p,.helpbox p,.rc-paper{font-size:16px!important;color:#46302A!important;line-height:1.55!important}
+.wfiles p.small,.spec dt,.spec dd{font-size:14px!important;color:#6b7a73!important}
+ul.wins{margin:0 0 6px!important}ul.wins li{padding:6px 0!important}.wfiles p{margin:3px 0!important}
