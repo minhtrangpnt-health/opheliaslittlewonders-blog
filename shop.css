@@ -171,3 +171,31 @@ main.wide{max-width:1240px}
 @media (max-width:760px){.pp-top.has-gal{grid-template-columns:1fr!important}}
 @media (max-width:760px){.sc-pr{gap:4px!important;flex-wrap:nowrap!important}.sc-pp{min-width:0;flex:1 1 auto;overflow:hidden}.sc-pp .eb-off{display:none!important}.sc-pp .eb-now{font-size:15px!important}.sc-pp .eb-was{font-size:11px}.sc-buy{flex:none!important}}
 @media (max-width:760px){.sc-pr{flex-direction:column!important;align-items:flex-start!important;gap:6px!important}.sc-pp{overflow:visible;width:100%}.sc-pp .eb-st{flex-direction:row!important;align-items:baseline!important;gap:6px;flex-wrap:wrap}.sc-pp .eb-now{font-size:16px!important}.sc-buy{align-self:stretch;justify-content:center}}
+/* 01/12 18:14: price + sale tight; Buy then See more right under */
+.sc-pr{display:grid!important;grid-template-columns:1fr auto;align-items:start!important;gap:4px 8px!important;flex-direction:initial!important}
+.sc-pp{min-width:0}
+.sc-pp .eb-st{flex-direction:column!important;align-items:flex-start!important;gap:0!important}
+.eb-l1{gap:4px!important;align-items:center}
+.sc-act{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.sc-act .sc-more{margin:0}
+.eb-cn{margin:6px 0 0;font-size:12px;line-height:1.35;color:#6d5d55;max-width:340px}
+.sc-note{font-size:12.5px;color:#6d5d55;margin:4px 0 0}
+@media (max-width:760px){.sc-pr{grid-template-columns:1fr!important}.sc-pp .eb-off{display:inline-block!important;font-size:9.5px!important;padding:1px 4px!important}.sc-pp .eb-now{font-size:15px!important}.sc-act{align-items:stretch}.sc-buy{justify-content:center}.sc-act .sc-more{text-align:center}}
+/* receive: narrower left, wider bonus */
+.rcv2{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)!important}
+.rcv2.one{grid-template-columns:1fr!important}
+@media (max-width:760px){.rcv2{grid-template-columns:1fr!important}}
+/* Good to know: light, underlined rows, no boxes */
+.faq details{background:none!important;box-shadow:none!important;border-radius:0!important;padding:8px 2px!important;margin:0!important;border-bottom:1px solid #e3d6c8}
+.faq summary{font-weight:600!important;font-size:14.5px!important;color:#2E5E4E}
+.faq summary::marker{color:#E0675A}
+/* video first in gallery */
+.gal-v{display:none;width:100%;aspect-ratio:4/3;object-fit:contain;background:#FFF8EC}
+.gal-snd{display:none;position:absolute;left:50%;bottom:12px;transform:translateX(-50%);background:rgba(46,94,78,.92);color:#fff;font-weight:800;font-size:14px;border-radius:999px;padding:6px 14px;white-space:nowrap}
+.gal.vid .gal-v,.gal.vid .gal-snd{display:block}
+.gal.vid .gal-m,.gal.vid .gal-zoom{display:none}
+.gal.vid .gal-big{cursor:pointer}
+.gal-vt{position:relative}
+.gal-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.eb-l1 .eb-now,.eb-st .eb-now{min-height:0!important;line-height:1.15!important;display:inline-block!important}.eb-st .eb-was{line-height:1.2!important;margin-top:1px}
+.eb-cn{font-size:12px!important;line-height:1.35!important}

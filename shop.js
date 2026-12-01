@@ -12,11 +12,13 @@ function html(id){var q=price(id);if(!q)return'';if(!q.pct)return'<span class="e
 document.querySelectorAll('[data-etsy]').forEach(function(el){var t=el.querySelector('.eb-p');var h=html(el.getAttribute('data-etsy'));if(h&&t)t.innerHTML=h});
 /* gallery: thumbnails, arrows, tap to enlarge */
 document.querySelectorAll('.gal').forEach(function(g){var m=g.querySelector('.gal-m');var b=[].slice.call(g.querySelectorAll('.gal-t button'));var row=g.querySelector('.gal-t');var cur=0;
- function show(i){cur=(i+b.length)%b.length;m.src=b[cur].getAttribute('data-src');b.forEach(function(y){y.classList.remove('on')});b[cur].classList.add('on');var x=b[cur];row.scrollTo({left:x.offsetLeft-row.clientWidth/2+x.clientWidth/2,behavior:'smooth'})}
+ var v=g.querySelector('.gal-v'),sn=g.querySelector('.gal-snd');function isv(){return b[cur]&&b[cur].hasAttribute('data-video')}
+ function show(i){cur=(i+b.length)%b.length;if(v){if(isv()){g.classList.add('vid');v.play().catch(function(){})}else{g.classList.remove('vid');v.pause()}}if(!isv())m.src=b[cur].getAttribute('data-src');b.forEach(function(y){y.classList.remove('on')});b[cur].classList.add('on');var x=b[cur];row.scrollTo({left:x.offsetLeft-row.clientWidth/2+x.clientWidth/2,behavior:'smooth'})}
  b.forEach(function(x,i){x.addEventListener('click',function(){show(i)})});if(b[0])b[0].classList.add('on');
  var pv=g.querySelector('.gal-prev'),nx=g.querySelector('.gal-next');if(pv)pv.onclick=function(){show(cur-1)};if(nx)nx.onclick=function(){show(cur+1)};
- var big=g.querySelector('.gal-big');if(big)big.onclick=function(){var o=document.createElement('div');o.className='lb';o.innerHTML='<button class="lb-x" aria-label="Close">×</button><button class="lb-a lb-p" aria-label="Previous">‹</button><img alt=""><button class="lb-a lb-n" aria-label="Next">›</button>';
-  var im=o.querySelector('img');function set(){im.src=b[cur].getAttribute('data-src')}set();
+ if(v&&isv())g.classList.add('vid');
+ var big=g.querySelector('.gal-big');if(big)big.onclick=function(){if(v&&isv()){v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play()}if(sn)sn.textContent=v.muted?'🔊 Tap for sound':'🔇 Tap to mute';return}var o=document.createElement('div');o.className='lb';o.innerHTML='<button class="lb-x" aria-label="Close">×</button><button class="lb-a lb-p" aria-label="Previous">‹</button><img alt=""><button class="lb-a lb-n" aria-label="Next">›</button>';
+  var im=o.querySelector('img');function set(){if(isv())show(cur+1);im.src=b[cur].getAttribute('data-src')}set();
   o.querySelector('.lb-p').onclick=function(e){e.stopPropagation();show(cur-1);set()};o.querySelector('.lb-n').onclick=function(e){e.stopPropagation();show(cur+1);set()};
   o.onclick=function(e){if(e.target===o||e.target.classList.contains('lb-x'))o.remove()};document.body.appendChild(o)}});
 /* bundles: "Save AU$x" against buying the books one by one at today's prices */
