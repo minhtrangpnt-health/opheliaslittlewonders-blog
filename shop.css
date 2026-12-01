@@ -246,3 +246,7 @@ ul.wins li.g b{color:#D8342C}
 .sb.sale h2{color:#C9503F}.sb.sale .sl{color:#7a4a3f;font-weight:700}
 .s-cats .c-sale{background:#EE7B6A!important;color:#fff!important;border-color:#EE7B6A!important}
 .sb[hidden],.s-cats a[hidden]{display:none!important}
+/* owner 01/12 23:09: calmer top + sale shelf without a box (must not look like Bundles) */
+.s-top{margin-top:4px!important;margin-bottom:10px!important}.s-top h1{margin:0!important;font-size:30px}.s-feat{margin:2px 0 0!important;font-size:14px}.s-offer{margin:6px 0 0!important;font-size:15px}
+.sb.sale{background:transparent!important;border:0!important;box-shadow:none!important;padding-left:0!important;padding-right:0!important;border-top:1px dashed #EE7B6A88!important;border-radius:0!important;padding-top:10px!important}
+.sb.sale h2{font-size:22px}

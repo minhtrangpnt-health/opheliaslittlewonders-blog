@@ -776,3 +776,11 @@ html body main #yours .shelf-h h2,html body main #yours .shelf-h h2 a,html body 
 html body main #books .tile img{background:linear-gradient(100deg,#fdeceb 0%,#fef0e0 20%,#FEF2D8 40%,#e9f4e1 60%,#e5f0fa 80%,#ebe9f8 100%)!important}
 /* owner 01/12 20:16: Free gifts chip in the home menu gets its colour too */
 .menu a[href="#gifts"]{background:#f6ebfa!important;color:#8a4fa8!important;border-color:#8a4fa855!important}
+/* owner 01/12 23:09: home top compact, closer to the logo */
+.home header.site{padding:10px 16px 4px}
+.home .hero{margin:4px 0 2px}.home .hero h1{font-size:30px;margin:0 0 2px}.home .hero p{font-size:14px}
+.home .hero .menu{padding:6px 0;gap:6px;margin-top:8px;border-bottom:0}.home .hero .menu a{font-size:13px;padding:4px 11px}
+.home .search{margin:6px auto 2px}
+.home li.hl2{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px}
+.home a.sale-banner{display:inline-block;background:#EE7B6A;color:#fff;border-radius:999px;padding:3px 14px;font-size:14px;font-weight:800;text-decoration:none}.home a.sale-banner[hidden]{display:none}.home a.sale-banner:hover{background:#C9503F}
+.home ul.about.hello{margin-top:6px;margin-bottom:10px;font-size:14px;line-height:1.4}
