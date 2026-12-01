@@ -24,7 +24,7 @@ document.querySelectorAll('.gal').forEach(function(g){var m=g.querySelector('.ga
 /* bundles: "Save AU$x" against buying the books one by one at today's prices */
 document.querySelectorAll('[data-save]').forEach(function(el){var ids=el.getAttribute('data-save').split(' ');var me=price(el.getAttribute('data-me'));if(!me)return;var sum=0;ids.forEach(function(i){var q=price(i);if(q)sum+=q.now});var sv=Math.round((sum-me.now)*100)/100;if(sv>0.5)el.textContent='Save '+money(sv);else el.remove()});
 /* See all: bands show 4 cards, the button opens the rest */
-document.querySelectorAll('.sg').forEach(function(g){var c=g.querySelectorAll(':scope > .sc');var b=g.closest('.sb');var btn=b&&b.querySelector('.seeall');if(c.length<=4){if(btn&&b.querySelectorAll('.sg').length===1)btn.remove();return}
+document.querySelectorAll('.sg:not(.lp)').forEach(function(g){if(g.closest('.sb')&&g.closest('.sb').querySelector('.seeall[href$=".html"]')){[].slice.call(g.querySelectorAll(':scope > .sc'),4).forEach(function(x){x.classList.add('sc-x')});return}var c=g.querySelectorAll(':scope > .sc');var b=g.closest('.sb');var btn=b&&b.querySelector('.seeall');if(c.length<=4){if(btn&&b.querySelectorAll('.sg').length===1)btn.remove();return}
  for(var i=4;i<c.length;i++)c[i].classList.add('sc-x');if(btn){btn.href='#';btn.onclick=function(e){e.preventDefault();var open=g.classList.toggle('all');btn.textContent=open?'Show less ↑':'See all →'}}});
 /* picture rows: 3 at a time, arrows move 2 pictures */
 document.querySelectorAll('.slide').forEach(function(r){var w=document.createElement('div');w.className='rw';r.parentNode.insertBefore(w,r);w.appendChild(r);
@@ -48,3 +48,5 @@ document.querySelectorAll('.clip video').forEach(function(v){v.removeAttribute('
  b.hidden=false;var ch=document.querySelector('.c-sale');if(ch)ch.hidden=false;
  var e=b.querySelector('.sale-end');if(e&&end){var t=new Date(end+'T12:00:00');e.textContent='Ends '+t.toLocaleDateString('en-AU',{day:'numeric',month:'long'})+'.'}
  if(location.hash==='#sale')setTimeout(function(){b.scrollIntoView({behavior:'smooth'})},50)})();
+/* owner 02/12: See all button takes the same colour as its shelf title */
+document.querySelectorAll('.bt').forEach(function(t){var h=t.querySelector('h2'),a=t.querySelector('.seeall');if(h&&a){var c=getComputedStyle(h).color;a.style.setProperty('color',c,'important');a.style.setProperty('border-color',c,'important')}});
