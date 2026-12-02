@@ -30,7 +30,7 @@ if(sh){
  +'.xs .xs-go{background:#F4B942;color:#7a1424;border-radius:999px;padding:7px 16px;font:800 15px/1 Nunito,system-ui,sans-serif}'
  +'@media(max-width:640px){.xs{flex-direction:column;gap:6px;padding:14px 12px;margin:4px 0 14px}.xs .xs-h{font-size:19px}.xs .xs-p{font-size:26px}.xs .xs-p small{font-size:15px}.xs .xs-d{font-size:14px}}';
  var x=document.createElement('a');x.className='xs';x.href='books.html';
- x.innerHTML='<i class="xs-sn" aria-hidden="true">'+Array(80).join('✦ ❄ ✧ ')+'</i><span class="xs-h">🎄 Christmas &amp; New Year Sale ✨</span><span class="xs-p">'+s.pct+'% OFF<small>'+(s.all?'everything':'selected items')+'</small></span><span class="xs-d">'+f(s.from)+' to '+f(s.to)+'</span><span class="xs-go">Shop the sale →</span>';
+ x.innerHTML='<i class="xs-sn" aria-hidden="true">'+Array(80).join('✦ ❄ ✧ ')+'</i><span class="xs-h">🎄 Christmas &amp; New Year Sale ✨</span><span class="xs-p">'+s.pct+'% OFF<small>'+(s.all?'everything':'selected items')+'</small></span><span class="xs-d">'+f(s.from)+' to '+f(s.to)+'</span>';
  sh.parentNode.insertBefore(x,sh.nextSibling);
  return}
 document.body.insertBefore(a,document.body.firstChild);
