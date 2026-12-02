@@ -42,6 +42,8 @@ document.querySelectorAll('.clip video').forEach(function(v){v.removeAttribute('
 /* owner 01/12 22:52: "On sale now" shelf shows only while an Etsy sale runs (Sydney date); cards not on sale today are removed */
 (function(){var b=document.getElementById('sale');if(!b)return;var P=window.OLW_PRICES||{sales:[]};
  var d;try{d=new Intl.DateTimeFormat('en-CA',{timeZone:'Australia/Sydney'}).format(new Date())}catch(e){d=new Date().toISOString().slice(0,10)}
+ /* owner 02/12: during a sale on EVERYTHING the shelf would list only a few items, so hide it (every card already shows its sale price; the top strip says it) */
+ if(P.sales.some(function(s){return s.all&&d>=s.from&&d<=s.to})){b.remove();return}
  var on={},end='';P.sales.forEach(function(s){if(d>=s.from&&d<=s.to){s.ids.forEach(function(i){on[i]=1});if(!end||s.to<end)end=s.to}});
  b.querySelectorAll('.sc').forEach(function(c){var p=c.querySelector('[data-etsy]');if(!p||!on[p.getAttribute('data-etsy')])c.remove()});
  if(!b.querySelector('.sc')){b.remove();return}
