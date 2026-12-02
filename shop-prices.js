@@ -25,6 +25,10 @@ window.OLW_PRICES = {
   },
   sales: [
     { name: "Wall art sale", from: "2026-11-26", to: "2026-12-04", pct: 20,
-      ids: ["4617698894", "4617698377", "4617707716", "4617708448"] }
+      ids: ["4617698894", "4617698377", "4617707716", "4617708448"] },
+    /* owner 02/12: Christmas & New Year Sale, 30% off EVERYTHING on Etsy (all: true = every price above).
+       banner = the strip at the top of every page while the sale runs (sale-banner.js). */
+    { name: "Christmas & New Year Sale", from: "2026-12-20", to: "2027-01-07", pct: 30, all: true, banner: true, ids: [] }
   ]
 };
+window.OLW_PRICES.sales.forEach(function (s) { if (s.all) s.ids = Object.keys(window.OLW_PRICES.items); });
