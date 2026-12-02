@@ -15,22 +15,23 @@ document.head.appendChild(st);
 var a=document.createElement('a');a.className='olw-sale';a.href='books.html';
 a.setAttribute('aria-label',s.name+': '+s.pct+'% off everything until '+end+'. Visit the shop.');
 a.innerHTML='🎄 <b>'+s.name+'</b><span class="os-p">'+s.pct+'% OFF '+(s.all?'everything':'selected items')+'</span><span class="os-e">until '+end+'</span><span class="os-go"> Shop now →</span>';
-/* owner 02/12 19:44 VN: on the home page the sale sits as a big Christmas card on the "Our little shop" shelf, in the title row (no top strip there) */
+/* owner 02/12 19:44 + 19:50 VN: on the home page the sale is a long festive band (red + gold) running the full width of the
+   "Our little shop" shelf, right under its title (no top strip there) */
 var sh=document.querySelector('#books .shelf-h');
 if(sh){
  var f=function(x){return new Date(x+'T12:00:00').toLocaleDateString('en-AU',{day:'numeric',month:'short'})};
- st.textContent+='.xs{display:flex;align-items:center;gap:14px;margin:6px 0 4px;padding:12px 18px;border-radius:18px;text-decoration:none;color:#FFF8EC;position:relative;overflow:hidden;'
- +'background:linear-gradient(135deg,#2E5E4E,#3d7a63);'
- +'box-shadow:0 4px 0 #b8404c,0 8px 18px rgba(46,94,78,.25);border:2px solid #F4B942}'
- +'.xs:hover{transform:translateY(-1px)}.xs .xs-i{font-size:38px;line-height:1}.xs .xs-t{flex:1;min-width:0}'
- +'.xs .xs-h{display:block;font:600 22px/1.15 Fredoka,Nunito,system-ui,sans-serif}.xs .xs-d{display:block;font:600 14px/1.35 Nunito,system-ui,sans-serif;opacity:.92;margin-top:3px}'
- +'.xs .xs-p{flex:none;width:92px;height:92px;border-radius:50%;background:#EE7B6A;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 30px/1 Fredoka,Nunito,system-ui,sans-serif;box-shadow:inset 0 0 0 4px #F4B942;transform:rotate(-8deg)}'
- +'.xs .xs-sn{position:absolute;inset:0;font-style:normal;color:rgba(255,255,255,.16);font-size:22px;letter-spacing:46px;line-height:60px;pointer-events:none;white-space:nowrap;overflow:hidden;padding-left:120px}.xs>span{position:relative}'+'.xs .xs-go{color:#F4B942;font-weight:800}'+'.xs .xs-p small{font-size:13px;font-weight:600;margin-top:2px}'
- +'#books .shelf-h.has-xs{grid-template-columns:auto auto 1fr!important;column-gap:16px}#books .shelf-h.has-xs>h2{grid-column:1;grid-row:1}#books .shelf-h.has-xs>.btn-all{grid-column:2;grid-row:1;justify-self:start;align-self:center}#books .shelf-h.has-xs>p{grid-column:1/3!important;grid-row:2}#books .shelf-h.has-xs>.xs{grid-column:3;grid-row:1/3;margin:0 8px 0 0;align-self:center}'
- +'.xs.xs-out{margin:4px 0 14px}@media(max-width:640px){.xs{padding:10px 14px;gap:12px}.xs .xs-i{font-size:28px}.xs .xs-h{font-size:18px}.xs .xs-d{font-size:13px}.xs .xs-p{width:70px;height:70px;font-size:23px}.xs .xs-p small{font-size:11px}}';
+ st.textContent+='.xs{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 22px;margin:6px 0 16px;padding:14px 24px;border-radius:14px;text-decoration:none;color:#FFF8EC;position:relative;overflow:hidden;'
+ +'background:linear-gradient(90deg,#9e1f33,#c8323f 30%,#d94a4a 50%,#c8323f 70%,#9e1f33);border-top:3px solid #F4B942;border-bottom:3px solid #F4B942;box-shadow:0 6px 16px rgba(158,31,51,.25)}'
+ +'#books .art{z-index:2}.xs:hover{filter:brightness(1.05)}.xs>span{position:relative;white-space:nowrap}'
+ +'.xs .xs-sn{position:absolute;inset:0;font-style:normal;color:rgba(255,236,170,.28);font-size:18px;letter-spacing:38px;line-height:28px;white-space:normal;word-break:break-all;pointer-events:none;overflow:hidden;padding:2px 0 0 18px}'
+ +'.xs .xs-h{font:600 26px/1.1 Fredoka,Nunito,system-ui,sans-serif}'
+ +'.xs .xs-p{font:700 30px/1 Fredoka,Nunito,system-ui,sans-serif;color:#F4B942;text-shadow:0 2px 0 rgba(0,0,0,.18)}.xs .xs-p small{font-size:18px;font-weight:600;color:#FFF8EC;margin-left:6px}'
+ +'.xs .xs-d{font:700 15px/1.3 Nunito,system-ui,sans-serif;opacity:.95}'
+ +'.xs .xs-go{background:#F4B942;color:#7a1424;border-radius:999px;padding:7px 16px;font:800 15px/1 Nunito,system-ui,sans-serif}'
+ +'@media(max-width:640px){.xs{flex-direction:column;gap:6px;padding:14px 12px;margin:4px 0 14px}.xs .xs-h{font-size:19px}.xs .xs-p{font-size:26px}.xs .xs-p small{font-size:15px}.xs .xs-d{font-size:14px}}';
  var x=document.createElement('a');x.className='xs';x.href='books.html';
- x.innerHTML='<i class="xs-sn" aria-hidden="true">❄ ❅ ❆ ❄ ❅</i><span class="xs-i" aria-hidden="true">🎄</span><span class="xs-t"><span class="xs-h">Christmas &amp; New Year Sale</span><span class="xs-d">'+(s.all?'Everything in our shop':'Selected items')+' · '+f(s.from)+' to '+f(s.to)+'</span><span class="xs-d xs-go">Shop the sale →</span></span><span class="xs-p">'+s.pct+'%<small>OFF</small></span>';
- if(innerWidth>640&&getComputedStyle(sh).display==='grid'){sh.classList.add('has-xs');sh.appendChild(x)}else{x.classList.add('xs-out');sh.parentNode.insertBefore(x,sh.nextSibling)}
+ x.innerHTML='<i class="xs-sn" aria-hidden="true">'+Array(80).join('✦ ❄ ✧ ')+'</i><span class="xs-h">🎄 Christmas &amp; New Year Sale ✨</span><span class="xs-p">'+s.pct+'% OFF<small>'+(s.all?'everything':'selected items')+'</small></span><span class="xs-d">'+f(s.from)+' to '+f(s.to)+'</span><span class="xs-go">Shop the sale →</span>';
+ sh.parentNode.insertBefore(x,sh.nextSibling);
  return}
 document.body.insertBefore(a,document.body.firstChild);
 })();
