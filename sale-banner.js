@@ -17,8 +17,8 @@ a.setAttribute('aria-label',s.name+': '+s.pct+'% off everything until '+end+'. V
 a.innerHTML='🎄 <b>'+s.name+'</b><span class="os-p">'+s.pct+'% OFF '+(s.all?'everything':'selected items')+'</span><span class="os-e">until '+end+'</span><span class="os-go"> Shop now →</span>';
 /* owner 02/12 19:44 + 19:50 VN: on the home page the sale is a long festive band (red + gold) running the full width of the
    "Our little shop" shelf, right under its title (no top strip there) */
-var sh=document.querySelector('#books .shelf-h');
-if(sh){
+var sh=document.querySelector('#books .shelf-h'),stop=document.querySelector('.s-top');
+if(sh||stop){
  var f=function(x){return new Date(x+'T12:00:00').toLocaleDateString('en-AU',{day:'numeric',month:'short'})};
  st.textContent+='.xs{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 22px;margin:6px 0 16px;padding:14px 24px;border-radius:14px;text-decoration:none;color:#FFF8EC;position:relative;overflow:hidden;'
  +'background:linear-gradient(90deg,#9e1f33,#c8323f 30%,#d94a4a 50%,#c8323f 70%,#9e1f33);border-top:3px solid #F4B942;border-bottom:3px solid #F4B942;box-shadow:0 6px 16px rgba(158,31,51,.25)}'
@@ -26,12 +26,12 @@ if(sh){
  +'.xs .xs-sn{position:absolute;inset:0;font-style:normal;color:rgba(255,236,170,.28);font-size:18px;letter-spacing:38px;line-height:28px;white-space:normal;word-break:break-all;pointer-events:none;overflow:hidden;padding:2px 0 0 18px}'
  +'.xs .xs-h{font:600 26px/1.1 Fredoka,Nunito,system-ui,sans-serif}'
  +'.xs .xs-p{font:700 30px/1 Fredoka,Nunito,system-ui,sans-serif;color:#F4B942;text-shadow:0 2px 0 rgba(0,0,0,.18)}.xs .xs-p small{font-size:18px;font-weight:600;color:#FFF8EC;margin-left:6px}'
- +'.xs .xs-d{font:700 15px/1.3 Nunito,system-ui,sans-serif;opacity:.95}'
+ +'.xs .xs-m{display:flex;flex-direction:column;align-items:center;gap:4px}.xs .xs-d{font:700 15px/1.3 Nunito,system-ui,sans-serif;opacity:.95}'+'@media(min-width:641px){#books+.xs,#books .xs{padding-right:130px}.s-top+.xs,.xs.xs-shop{padding-right:24px}}'
  +'.xs .xs-go{background:#F4B942;color:#7a1424;border-radius:999px;padding:7px 16px;font:800 15px/1 Nunito,system-ui,sans-serif}'
- +'@media(max-width:640px){.xs{flex-direction:column;gap:6px;padding:14px 12px;margin:4px 0 14px}.xs .xs-h{font-size:19px}.xs .xs-p{font-size:26px}.xs .xs-p small{font-size:15px}.xs .xs-d{font-size:14px}}';
+ +'.xs-shop{margin:8px 0 12px}@media(max-width:640px){.xs{flex-direction:column;gap:6px;padding:14px 12px;margin:4px 0 14px}.xs .xs-h{font-size:19px}.xs .xs-p{font-size:26px}.xs .xs-p small{font-size:15px}.xs .xs-d{font-size:14px}}';
  var x=document.createElement('a');x.className='xs';x.href='books.html';
- x.innerHTML='<i class="xs-sn" aria-hidden="true">'+Array(80).join('✦ ❄ ✧ ')+'</i><span class="xs-h">🎄 Christmas &amp; New Year Sale ✨</span><span class="xs-p">'+s.pct+'% OFF<small>'+(s.all?'everything':'selected items')+'</small></span><span class="xs-d">'+f(s.from)+' to '+f(s.to)+'</span>';
- sh.parentNode.insertBefore(x,sh.nextSibling);
+ x.innerHTML='<i class="xs-sn" aria-hidden="true">'+Array(80).join('✦ ❄ ✧ ')+'</i><span class="xs-h">🎄 Christmas &amp; New Year Sale ✨</span><span class="xs-m"><span class="xs-p">'+s.pct+'% OFF<small>'+(s.all?'everything':'selected items')+'</small></span><span class="xs-d">'+f(s.from)+' to '+f(s.to)+'</span></span>';
+ if(sh){sh.parentNode.insertBefore(x,sh.nextSibling)}else{x.classList.add('xs-shop');x.href='#';x.onclick=function(e){e.preventDefault()};x.style.cursor='default';stop.parentNode.insertBefore(x,stop)}
  return}
 document.body.insertBefore(a,document.body.firstChild);
 })();
