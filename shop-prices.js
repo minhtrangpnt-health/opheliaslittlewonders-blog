@@ -35,7 +35,22 @@ window.OLW_PRICES = {
       ids: ["4617698894", "4617698377", "4617707716", "4617708448"] },
     /* owner 06/12: Christmas & New Year Sale, 50% off (was 30%) EVERYTHING on Etsy (all: true = every price above).
        banner = the strip at the top of every page while the sale runs (sale-banner.js). */
-    { name: "Christmas & New Year Sale", from: "2026-12-20", to: "2027-01-07", pct: 50, all: true, banner: true, ids: [] }
+    { name: "Christmas & New Year Sale", from: "2026-12-20", to: "2027-01-07", pct: 50, all: true, banner: true, ids: [] },
+    /* owner 22/12 (decision card): Back to School sale 25% off maths, writing, K books, games + their Level combos only.
+       theme = look of the strip/band (sale-banner.js); what = words after "25% OFF". */
+    { name: "Back to School Sale", from: "2027-01-26", to: "2027-02-08", pct: 25, banner: true, theme: "school",
+      what: "maths, writing & games",
+      ids: [
+        /* writing C01-C04 */ "4629701779", "4629704771", "4629716230", "4629717094",
+        /* maths E01-E03 */ "4629710883", "4629712443", "4629723704",
+        /* Level 2 D01-D04 */ "4629715285", "4629716079", "4629727034", "4629726981",
+        /* games F01-F04 */ "4626863790", "4626855267", "4626856695", "4626867698",
+        /* K01-K11 */ "4644450622", "4644458547", "4644459609", "4644453872", "4644454554", "4644461575",
+        "4644455444", "4644455996", "4644463309", "4644457002", "4644457314",
+        /* 6 Level combos */ "4644505827", "4644499276", "4644506121", "4644506275", "4644499784", "4644499940"
+      ] },
+    /* owner 22/12: Easter Sale 25% off everything (Easter Sunday 28/3/2027) */
+    { name: "Easter Sale", from: "2027-03-15", to: "2027-03-29", pct: 25, all: true, banner: true, theme: "easter", ids: [] }
   ]
 };
 window.OLW_PRICES.sales.forEach(function (s) { if (s.all) s.ids = Object.keys(window.OLW_PRICES.items); });
