@@ -36,9 +36,9 @@ window.OLW_PRICES = {
     /* owner 06/12: Christmas & New Year Sale, 50% off (was 30%) EVERYTHING on Etsy (all: true = every price above).
        banner = the strip at the top of every page while the sale runs (sale-banner.js). */
     { name: "Christmas & New Year Sale", from: "2026-12-20", to: "2027-01-07", pct: 50, all: true, banner: true, ids: [] },
-    /* owner 22/12 (decision card): Back to School sale 25% off maths, writing, K books, games + their Level combos only.
-       theme = look of the strip/band (sale-banner.js); what = words after "25% OFF". */
-    { name: "Back to School Sale", from: "2027-01-26", to: "2027-02-08", pct: 25, banner: true, theme: "school",
+    /* owner 22/12 (decision card), owner 24/12 changed 25% -> 30%: Back to School sale 30% off maths, writing, K books, games + their Level combos only.
+       theme = look of the strip/band (sale-banner.js); what = words after "30% OFF". */
+    { name: "Back to School Sale", from: "2027-01-26", to: "2027-02-08", pct: 30, banner: true, theme: "school",
       what: "maths, writing & games",
       ids: [
         /* writing C01-C04 */ "4629701779", "4629704771", "4629716230", "4629717094",
@@ -49,8 +49,11 @@ window.OLW_PRICES = {
         "4644455444", "4644455996", "4644463309", "4644457002", "4644457314",
         /* 6 Level combos */ "4644505827", "4644499276", "4644506121", "4644506275", "4644499784", "4644499940"
       ] },
-    /* owner 22/12: Easter Sale 25% off everything (Easter Sunday 28/3/2027) */
-    { name: "Easter Sale", from: "2027-03-15", to: "2027-03-29", pct: 25, all: true, banner: true, theme: "easter", ids: [] }
+    /* owner 24/12: about 2 weeks full price, then 2 weeks 25% off; big occasions 30%. Same dates as Etsy LATESUMMER25, EASTER30, AUTUMN25. */
+    { name: "Summer Sale", from: "2027-02-23", to: "2027-03-08", pct: 25, all: true, banner: true, theme: "shop", ids: [] },
+    /* Easter Sale 30% off everything (Easter Sunday 28/3/2027), moved from 15-29/3 */
+    { name: "Easter Sale", from: "2027-03-23", to: "2027-04-05", pct: 30, all: true, banner: true, theme: "easter", ids: [] },
+    { name: "Autumn Sale", from: "2027-04-20", to: "2027-05-03", pct: 25, all: true, banner: true, theme: "shop", ids: [] }
   ]
 };
 window.OLW_PRICES.sales.forEach(function (s) { if (s.all) s.ids = Object.keys(window.OLW_PRICES.items); });

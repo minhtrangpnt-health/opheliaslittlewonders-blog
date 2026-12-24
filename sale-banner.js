@@ -4,9 +4,10 @@
 var P=window.OLW_PRICES;if(!P||!P.sales)return;
 var d;try{d=new Intl.DateTimeFormat('en-CA',{timeZone:'Australia/Sydney'}).format(new Date())}catch(e){d=new Date().toISOString().slice(0,10)}
 var s=null;P.sales.forEach(function(x){if(x.banner&&d>=x.from&&d<=x.to)s=x});if(!s||document.querySelector('.olw-sale'))return;
-/* owner 22/12: each sale has a theme (xmas = default, school, easter) for icons + band colours; what = words after the % when not everything */
+/* owner 22/12: each sale has a theme (xmas = default, school, easter, shop = plain 2-week sales) for icons + band colours; what = words after the % when not everything */
 var T={xmas:{i:'🎄',j:'✨',sn:'✦ ❄ ✧ ',bg:'#9e1f33,#c8323f 30%,#d94a4a 50%,#c8323f 70%,#9e1f33',sh:'158,31,51',go:'#7a1424'},
  school:{i:'✏️',j:'📚',sn:'✎ ★ ✐ ',bg:'#1f4a3d,#2E5E4E 30%,#3b7361 50%,#2E5E4E 70%,#1f4a3d',sh:'46,94,78',go:'#2E5E4E'},
+ shop:{i:'🛍️',j:'✨',sn:'✦ ★ ✧ ',bg:'#c85a4a,#EE7B6A 30%,#f08e7e 50%,#EE7B6A 70%,#c85a4a',sh:'200,90,74',go:'#b4493a'},
  easter:{i:'🐣',j:'🌷',sn:'✿ ❀ ✾ ',bg:'#9a332b,#bf4a3c 30%,#cf5a48 50%,#bf4a3c 70%,#9a332b',sh:'154,51,43',go:'#9a332b'}}[s.theme||'xmas'];
 var what=s.all?'everything':(s.what||'selected items');
 var end=new Date(s.to+'T12:00:00').toLocaleDateString('en-AU',{day:'numeric',month:'long'});
